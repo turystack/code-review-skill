@@ -194,11 +194,14 @@ queries and the requests.
   `Promise.all`, a getter, a component of the row;
 - the page is cut before the filter, so pages come short or a record is missing;
 - the total or the counts use another filter than the rows;
-- a read has no limit and its table grows with the customer.
+- a read has no limit and its table grows with the customer;
+- rows are read whole and then paged, sorted, counted or summed in memory;
+- the screen asks for page after page with nobody scrolling.
 
 **Law** `turystack-backend-pattern` › `UC-9`,
 `turystack-backend-pattern` › `REP-L1`, `turystack-backend-pattern` › `CTL-13`;
-`turystack-frontend-pattern` › `API-12`, `turystack-frontend-pattern` › `PRF-2`.
+`turystack-frontend-pattern` › `API-12`, `turystack-frontend-pattern` › `API-13`,
+`turystack-frontend-pattern` › `PRF-2`.
 
 ## 9 · A screen left stale
 
