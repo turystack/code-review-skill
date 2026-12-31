@@ -3,7 +3,7 @@
 	"name": "@turystack/code-review",
 	"description": "Code review skill — it reviews one finished feature or pull request against its docs, cases, contract and code, tries to refute every finding before reporting it, and answers in a short list ordered by severity. Installed into .claude/skills and/or .codex/skills via the turystack CLI.",
 	"private": false,
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"packageManager": "pnpm@10.12.3",
 	"sideEffects": false,
 	"publishConfig": {
